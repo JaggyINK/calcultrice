@@ -1,0 +1,125 @@
+Comment
+l
+'envoyer sur ta TI-83 Premium CE
+
+1.
+Télécharge
+TI
+Connect
+CE
+sur
+https: // education.ti.com / fr / software / details / en / CA9C74CAD02440A69FDC7189D7E1B6C2 / swticonnectcesoftware
+si
+tu
+ne
+l
+'as pas déjà
+2.
+Ouvre
+TI
+Connect
+CE, ta
+calculatrice
+branchée
+en
+USB
+devrait
+être
+détectée
+3.
+Va
+dans
+l
+'onglet "Explorateur" (icône ordinateur)
+4.
+Glisse - dépose
+le
+fichier
+EXLED.py
+dans
+la
+fenêtre, ou
+utilise
+le
+bouton
+"Envoyer"
+5.
+Sur
+la
+calculatrice: prgm → Python
+AppVar → EXLED → Entrée
+
+Ce
+que
+fait
+le
+script
+sur
+la
+calculatrice
+
+- Dessine
+un
+fond
+sombre
+avec
+un
+cadre
+stylisé
+- Affiche
+"MODE EXAMEN"
+et
+un
+chronomètre
+- La
+LED
+orange
+clignote
+visuellement
+à
+l
+'écran :
+- 10
+premières
+secondes: clignotement
+rapide(0.3
+s)
+- Ensuite: clignotement
+lent(1
+s
+ON / 3
+s
+OFF) — comme
+la
+vraie
+LED
+- Appuie
+sur[on]
+pour
+désactiver → la
+LED
+passe
+au
+vert
+puis
+s
+'éteint
+
+Prérequis
+
+- OS
+5.5 + sur
+la
+calculatrice(pour
+le
+module
+ti_draw)
+- Tu
+peux
+vérifier
+ta
+version
+dans
+2
+nde → mem → A
+propos
